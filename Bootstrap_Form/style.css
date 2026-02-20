@@ -1,0 +1,36 @@
+body {
+    background: linear-gradient(to right, #667eea, #764ba2);
+}
+
+/* Card Styling */
+.card {
+    border-radius: 12px;
+}
+
+/* Media Queries */
+
+/* Tablet */
+@media (max-width: 768px) {
+    h3 {
+        font-size: 22px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    h3 {
+        font-size: 20px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .btn {
+        font-size: 14px;
+    }
+}
